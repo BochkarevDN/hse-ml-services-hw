@@ -1,0 +1,15 @@
+# Датасет (не загружаем в репозиторий по требованиям)
+data/*.csv
+data/*.xlsx
+*.csv
+
+# Python и окружение
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# macOS и IDE
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
